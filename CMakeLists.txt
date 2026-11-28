@@ -1,4 +1,4 @@
-cmake_minimum_required (VERSION 3.31)
+cmake_minimum_required (VERSION 3.28)
 project (tntk)
 if (WIN32)
     option(USE_DCL "Use DCL when found" OFF)
